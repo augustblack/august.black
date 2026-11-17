@@ -1,6 +1,6 @@
 import { type JSX } from "solid-js"
 import { Project } from './types'
-import { MediaProps, Audio } from '../media'
+import { MediaProps, AudioCaption } from '../media'
 import { Link } from '../link'
 
 const media: MediaProps[] = [
@@ -11,17 +11,17 @@ const media: MediaProps[] = [
     width: 1440,
     height: 1152,
     blurDataURL: "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoKAAgAAUAmJZQCdAD0NuzdwAD+/qrwb0v4eoSD/8Ffetb/LfSb/foQPiuMl7TbG3+Vgns/MLhgJUfft6Ao0rv/C4T+mIz39AAAAA==",
-    caption: () => (<div>
-      <Audio class="mt-1"
+    caption: () => (
+      <AudioCaption
         id='fundament_out_of_space'
         sources={[
           { type: 'audio/mp4', src: 'https://assets.august.black/media/fundament/out_of_space.m4a' },
           { type: 'audio/mp3', src: 'https://assets.august.black/media/fundament/out_of_space.mp3' },
           { type: 'audio/ogg', src: 'https://assets.august.black/media/fundament/out_of_space.ogg' }
-        ]} />
-      <div class="">top: August Black, bottom: Markus Seidl.</div>
-    </div>)
-
+        ]}>
+        <div class="">top: August Black, bottom: Markus Seidl.</div>
+      </AudioCaption>
+    )
   },
   {
     kind: 'image',
@@ -55,16 +55,15 @@ const media: MediaProps[] = [
     height: 924,
     blurDataURL: "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAQCdASoKAAgAAUAmJQBOgCHciUSfCAD+0ng373kfnXkWGN62eg/SdV+qkLkwabvknVqvypzZDE/gCX4smvNZ9E3uz3OvmCOLDFBp9R6ObQNhdAkfExSP4sq3B7BJmdyFmkod+5nf6CWAAAA=",
     alt: 'collage of people cooking in front of microphones',
-    caption: () => (<div>
-      <Audio
-        class="float-right ml-1 mb-1 p-0 w-1/2"
+    caption: () => (
+      <AudioCaption
         id='funda_track9'
         sources={[
           { type: 'audio/mp3', src: 'https://assets.august.black/media/fundament/track9_128.mp3' }
-        ]} />
-      <div class="">We were interested in doing the show from remote locations via streaming media.
-        Typically we&apos;d cook or hang with friends.</div>
-    </div>)
+        ]}>
+        <div class="">We were interested in doing the show from remote locations via streaming media.
+          Typically we&apos;d cook or hang with friends.</div>
+      </AudioCaption>)
   },
   {
     kind: 'image',
@@ -73,15 +72,14 @@ const media: MediaProps[] = [
     height: 1152,
     blurDataURL: "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoKAAgAAUAmJbACdAYqXbXwtFIDAAD+vo1234c0fGpIkE9el4dWvsxNcOS7sB2iXHIl9opxU3a5S0JlRI6PYpaBrGO0OTOF6LDHESMwP+/qVnp/Z+186+nGsbf7sl8FXiAAAA==",
     alt: 'collage of 4 photos showing a kid pool with a condom-covered microphone immersed in water',
-    caption: () => (<div>
-      <Audio
-        class="float-right ml-1 mb-1 p-0 w-1/2"
+    caption: () => (
+      <AudioCaption
         id='funda_track4'
         sources={[
           { type: 'audio/mp3', src: 'https://assets.august.black/media/fundament/track4_128.mp3' }
-        ]} />
-      <div class="">The underwater show - live radio from a terrace swimming pool in the altstadt of Linz.</div>
-    </div>)
+        ]} >
+        <div class="">The underwater show - live radio from a terrace swimming pool in the altstadt of Linz.</div>
+      </AudioCaption>)
   },
   {
     kind: 'image',
@@ -107,17 +105,16 @@ const media: MediaProps[] = [
     height: 792,
     blurDataURL: "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAQCdASoKAAgAAUAmJQBOgB6PVSUAAP799lv1fZqMrV/gpbVJPrdZ1PcXakVQZ/ieDFwHk3gyLtlfZmftNKkmlfHCQ6Z+9frgMFHnUY2q/X2jkmWELUUT1FxRoAAA",
     alt: 'hand holding microphone pointed at clouds',
-    caption: () => (<div>
-      <Audio
-        class="float-right ml-1 mb-1 p-0 w-1/2"
+    caption: () => (
+      <AudioCaption
         id='funda_outofspace128'
         sources={[
           { type: 'audio/mp3', src: 'https://assets.august.black/media/fundament/outofspace128.mp3' }
         ]}
-      />
-      <div class="">Live radio event at the <b>Solar Circuit Festival</b> in Hobart, Tasmania and streamed LIVE-to-AIR on Radio FRO (Linz) and Radio Orange (Vienna) on <b>February 14th, 2002.</b>
-      </div>
-    </div>)
+      >
+        <div class="">Live radio event at the <b>Solar Circuit Festival</b> in Hobart, Tasmania and streamed LIVE-to-AIR on Radio FRO (Linz) and Radio Orange (Vienna) on <b>February 14th, 2002.</b>
+        </div>
+      </AudioCaption>)
   },
   {
     kind: 'image',
@@ -136,15 +133,14 @@ const media: MediaProps[] = [
     height: 576,
     blurDataURL: "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoKAAgAAUAmJagCdLoAAwkTrkgAAP78rHe23C8EYEm2gyQ3/Ys5bAvH/8Wh1odaGxoAAA==",
     alt: 'white sheep head on green background',
-    caption: () => (<div>
-      <Audio
-        class="ml-1 mb-1 p-0"
+    caption: () => (
+      <AudioCaption
         id='funda_slowschwitt'
         sources={[
           { type: 'audio/mp3', src: 'https://assets.august.black/media/fundament/slowschwitt.m4a' }
-        ]} />
-      <div class="">Live audio streaming for <a href="http://www.kunstradio.at/PROJECTS/SCHWITTERS/">SCWITTRADIO</a> and track 21 on the <a href="http://www.kunstradio.at/PROJECTS/SCHWITTCD/">SCHWITTCD</a>.</div>
-    </div>)
+        ]} >
+        <div class="">Live audio streaming for <a href="http://www.kunstradio.at/PROJECTS/SCHWITTERS/">SCWITTRADIO</a> and track 21 on the <a href="http://www.kunstradio.at/PROJECTS/SCHWITTCD/">SCHWITTCD</a>.</div>
+      </AudioCaption>)
   },
   {
     kind: 'image',

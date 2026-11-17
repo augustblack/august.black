@@ -172,7 +172,6 @@ export const Audio: Component<{
   id: string
   sources: MediaSources
   class?: string
-  small?: boolean
 }> = (props) => {
   const handlePlay = () => pausePlayingAudio(props.id)
   return (
@@ -188,6 +187,21 @@ export const Audio: Component<{
     </audio>
   )
 }
+
+export const AudioCaption: Component<{
+  id: string
+  sources: MediaSources
+  children?: JSX.Element
+}> = (props) => (
+  <div class='flex flex-wrap gap-2 items-center'>
+    <Audio
+      class='flex-shrink'
+      id={props.id}
+      sources={props.sources}
+    />
+    {props.children}
+  </div>
+)
 
 export const MediaGroup: Component<MediaGroupProps> = (props) => {
   let carouselRef: HTMLDivElement | undefined

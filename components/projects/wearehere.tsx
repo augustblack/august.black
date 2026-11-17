@@ -1,6 +1,6 @@
 import type { JSX } from "solid-js"
 import { Project } from './types'
-import { Audio, ImageProps } from '../media'
+import { AudioCaption, ImageProps } from '../media'
 import { Link, LinkPlain } from '../link'
 
 const media: ImageProps[] = [
@@ -11,18 +11,18 @@ const media: ImageProps[] = [
     width: 1280,
     height: 720,
     blurDataURL: "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoKAAYAAUAmJYgCdEyAfoABqKH/KADylZbc4qPiw3mBffcLPeDoVVIiJa9vFDD4F0tiXvraKgG7jJBz0Kb+XnvmEf7r/MUru1ts/JOYZ/Rd+JkeAAA=",
-    caption: () => (<div class='flex flex-wrap gap-2 items-center'>
-      <Audio
+    caption: () => (
+      <AudioCaption
         id='wearehere_panflute'
         sources={[
           { type: 'audio/webm', src: 'https://assets.august.black/media/wearehere/panflute.webm' },
           { type: 'audio/flac', src: 'https://assets.august.black/media/wearehere/panflute.flac' }
         ]}
-      />
-      <div class='flex-grow'>
-        <LinkPlain href="https://www.google.com/maps/place/19%C2%B028'00.1%22S+68%C2%B038'38.0%22W/@-20.0950637,-81.7838969,4.98z/data=!4m5!3m4!1s0x0:0x0!8m2!3d-19.4667!4d-68.6439">Near Cariquima, Chile.</LinkPlain>
-      </div>
-    </div>)
+      >
+        <div class='flex-grow'>
+          <LinkPlain href="https://www.google.com/maps/place/19%C2%B028'00.1%22S+68%C2%B038'38.0%22W/@-20.0950637,-81.7838969,4.98z/data=!4m5!3m4!1s0x0:0x0!8m2!3d-19.4667!4d-68.6439">Near Cariquima, Chile.</LinkPlain>
+        </div>
+      </AudioCaption>)
   },
   {
     kind: 'image',
@@ -31,18 +31,18 @@ const media: ImageProps[] = [
     width: 1280,
     height: 720,
     blurDataURL: "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoKAAYAAUAmJZgCdAEOeIFokwAA/Nl4rUCIx89Nebqz2/a6bUvQvlXp3Xy1WFp/D6322nECKNyG/yBjQzXl1SySf2QSgAAA",
-    caption: () => (<div class='flex flex-wrap gap-2 items-center'>
-      <Audio
+    caption: () => (
+      <AudioCaption
         id='wearehere_ship'
         sources={[
           { type: 'audio/webm', src: 'https://assets.august.black/media/wearehere/ship.webm' },
           { type: 'audio/flac', src: 'https://assets.august.black/media/wearehere/ship.flac' }
         ]}
-      />
-      <div class='flex-grow'>
-        <LinkPlain external href="https://www.google.com/maps/place/40%C2%B049'39.2%22N+140%C2%B041'36.5%22E/@40.827559,140.693473,10z/data=!4m5!3m4!1s0x0:0x0!8m2!3d40.827559!4d140.693473">Near Aomori, Japan.</LinkPlain>
-      </div>
-    </div>)
+      >
+        <div class='flex-grow'>
+          <LinkPlain external href="https://www.google.com/maps/place/40%C2%B049'39.2%22N+140%C2%B041'36.5%22E/@40.827559,140.693473,10z/data=!4m5!3m4!1s0x0:0x0!8m2!3d40.827559!4d140.693473">Near Aomori, Japan.</LinkPlain>
+        </div>
+      </AudioCaption>)
   },
   {
     kind: 'image',
@@ -51,20 +51,18 @@ const media: ImageProps[] = [
     width: 1280,
     height: 720,
     blurDataURL: "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoKAAYAAUAmJZACdAEQFLlZavsAAP7h9ZF8eG/i0GF/JufFs3MK27/Wl72dlQ+qHcSOznQ5wsiPXE3FB/2X462DF6wwAA==",
-    caption: () => (<div class='flex flex-wrap gap-2 items-center'>
-      <Audio
-        class='flex-shrink'
+    caption: () => (
+      <AudioCaption
         id='wearehere_argentina_raceway'
-        small={true}
         sources={[
           { type: 'audio/webm', src: 'https://assets.august.black/media/wearehere/argentina_raceway.webm' },
           { type: 'audio/flac', src: 'https://assets.august.black/media/wearehere/argentina_raceway.flac' }
         ]}
-      />
-      <div class='flex-grow'>
-        <LinkPlain external href="https://www.google.com/maps/place/37%C2%B052'53.1%22S+58%C2%B015'52.0%22W/@-28.3591471,-64.4582726,4.68z/data=!4m5!3m4!1s0x0:0x0!8m2!3d-37.8814249!4d-58.2644463">Near Balcarce, Argentina.</LinkPlain>
-      </div>
-    </div>)
+      >
+        <div class='flex-grow'>
+          <LinkPlain external href="https://www.google.com/maps/place/37%C2%B052'53.1%22S+58%C2%B015'52.0%22W/@-28.3591471,-64.4582726,4.68z/data=!4m5!3m4!1s0x0:0x0!8m2!3d-37.8814249!4d-58.2644463">Near Balcarce, Argentina.</LinkPlain>
+        </div>
+      </AudioCaption>)
   },
   {
     kind: 'image',

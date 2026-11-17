@@ -1,6 +1,6 @@
 import { For, JSX } from "solid-js"
 import { Project } from './types'
-import { MediaProps, Audio } from '../media'
+import { MediaProps, AudioCaption } from '../media'
 import { Link, LinkPlain } from '../link'
 import Image from '../image'
 
@@ -161,19 +161,17 @@ const media: MediaProps[] = [
     height: 720,
     blurDataURL: "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwAgCdASoKAAcAAUAmJaACdEf/2SIC/nTzsKQAAP7SOHIryPSVBnINmnt3tkmuybXv27XBi7cujcd2N0o+Lp2URVWPibxVfO/x3AgWPP6KcYI08wbhe/7Dfw3aqIPM7T2Yd9X/dfz7jvx2y64LuAAA",
     alt: '14 people looking at speaker on large porch',
-    caption: () => (<div class='flex flex-wrap'>
-      <Audio
-        class='mt-1 flex-shrink mr-2'
-        small={true}
+    caption: () => (
+      <AudioCaption
         id='wavefarm_workshop'
         sources={[
           { type: 'audio/mp3', src: 'https://assets.august.black/media/mezcal/wavefarm_workshop_edit.mp3' }
         ]}
-      />
-      <div class='flex-grow'>Mezcal workshop at <LinkPlain external href="https://wavefarm.org">Wave Farm</LinkPlain>.
-        <Alon />
-      </div>
-    </div>
+      >
+        <div class='flex-grow'>Mezcal workshop at <LinkPlain external href="https://wavefarm.org">Wave Farm</LinkPlain>.
+          <Alon />
+        </div>
+      </AudioCaption>
     )
   },
   {
@@ -220,17 +218,16 @@ const media: MediaProps[] = [
     height: 720,
     blurDataURL: "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoKAAcAAUAmJZwC7AEXfrFy3jkAAP7rxpD2eNB/6td11OqhRtf8dZ//Rw8/1JdIAyXLEw4tcEfJIfv74v/Kvr6sosanCBGALK1yXfMkbadSRQMCvvKOAAAA",
     alt: 'trashcans taped to the leg, cell phones inside',
-    caption: () => (<div class='flex flex-wrap'>
-      <Audio
-        class='mt-1 flex-shrink mr-2'
+    caption: () => (
+      <AudioCaption
         id='wavefarm_footsteps'
         sources={[
           { type: 'audio/mp3', src: 'https://assets.august.black/media/mezcal/wavefarm_footsteps.mp3' }
         ]}
-        small={true} />
-      <div class='flex-grow'>&quot;Footsteps on Gravel&quot; <LinkPlain external href="https://wavefarm.org">&copy;Wave Farm</LinkPlain>, summer 2021.
-      </div>
-    </div>
+      >
+        <div class='flex-grow'>&quot;Footsteps on Gravel&quot; <LinkPlain external href="https://wavefarm.org">&copy;Wave Farm</LinkPlain>, summer 2021.
+        </div>
+      </AudioCaption>
     )
   },
   {
@@ -253,16 +250,15 @@ const media: MediaProps[] = [
     height: 720,
     blurDataURL: "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoKAAcAAUAmJQBOgCfQbo67bIAA/v3HPyAahtrlePueenC9NY08vpRiHUY4yrthFqIYVSFexDeCVGWSICLNUzavDbdmKj0D9r9TyLKKBLIzVqDKAAA=",
     alt: 'collage of man and women outside detention centers',
-    caption: () => (<div class='flex flex-wrap gap-2 items-center'>
-      <Audio
-        class='flex-1'
+    caption: () => (
+      <AudioCaption
         id='wavefarm_migrant_detention_radio'
         sources={[
           { type: 'audio/mp3', src: 'https://assets.august.black/media/mezcal/wavefarm_migrant_detention_radio.mp3' }
         ]}
-      />
-      <div class='flex-grow'><Link external href='https://wavefarm.org/wf/archive/v93f5v'>Migrant Detention Radio</Link> - live from the Aurora, CO and Otay Mesa, CA detention centers by <Link external href='http://eliseortiz.net/'>Eliseo Ortiz</Link> and <Link external href='https://www.jessica-ordaz.com/'>Prof. Jessica Ordaz</Link>.</div>
-    </div>
+      >
+        <div class='flex-grow'><Link external href='https://wavefarm.org/wf/archive/v93f5v'>Migrant Detention Radio</Link> - live from the Aurora, CO and Otay Mesa, CA detention centers by <Link external href='http://eliseortiz.net/'>Eliseo Ortiz</Link> and <Link external href='https://www.jessica-ordaz.com/'>Prof. Jessica Ordaz</Link>.</div>
+      </AudioCaption>
     )
   },
   {

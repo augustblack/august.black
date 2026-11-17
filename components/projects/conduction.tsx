@@ -1,7 +1,7 @@
 import type { JSX } from 'solid-js'
 import { Project } from './types'
 import { Link } from '../link'
-import { MediaProps } from '../media'
+import { MediaProps, AudioCaption } from '../media'
 import Image from '../image'
 
 const Paper = () => (
@@ -102,7 +102,15 @@ const media: MediaProps[] = [
     width: 6000,
     height: 4000,
     blurDataURL: "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAQCdASoKAAcAAUAmJQBOgCLZnXNVByAAzjN+H8LfnWDYovU+1Voco4ojHKUAj1vIdwGefF4MyR5RFzTt8ruU2s/3E5cSsmXoxkWxl3xgoW8Ndc8cIXt8+JRryCsju7pzi+jtqGDBpK3SAAA=",
-    caption: () => (<div>April 4th, 2025 - Live washing machines for a show titled &ldquo;White Washing&rdquo;.<audio src="https://assets.august.black/conduction_series/recordings/2025_04_04-propagandaCan.mp3" controls class="h-8 outline-none mt-1" /></div>)
+    caption: () => (
+      <AudioCaption
+        id='conduction_whitewashing'
+        sources={[
+          { type: 'audio/mp3', src: 'https://assets.august.black/conduction_series/recordings/2025_04_04-propagandaCan.mp3' },
+        ]}
+      >
+        <div>April 4th, 2025 - Live washing machines for a show titled &ldquo;White Washing&rdquo;.</div>
+      </AudioCaption>)
   },
   {
     kind: 'image',
@@ -121,7 +129,15 @@ const media: MediaProps[] = [
     height: 1600,
     blurDataURL: "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoKAAkAAUAmJbACw7EO/y2RAAD+/ojDNe+R8wPAGo2koBADo1JPSN/9h16l+m/v//iANZxmdZ0cRfcNYSAAAA==",
     alt: 'mezcal interface',
-    caption: () => (<div>Dec. 1st, 2023 - Live from the Bogot&aacute; Planetario as part of the Domo Lleno Festival 2023. <audio src="https://assets.august.black/conduction_series/recordings/2023_12_01-the_sun.mp3" controls class="h-8 outline-none mt-1" /></div>)
+    caption: () => (
+      <AudioCaption
+        id='conduction_thesun'
+        sources={[
+          { type: 'audio/mp3', src: 'https://assets.august.black/conduction_series/recordings/2023_12_01-the_sun.mp3' },
+        ]}
+      >
+        <div>Dec. 1st, 2023 - Live from the Bogot&aacute; Planetario as part of the Domo Lleno Festival 2023.</div>
+      </AudioCaption>)
   },
   {
     kind: 'image',
