@@ -57,6 +57,27 @@ const media: MediaProps[] = [
 
   {
     kind: 'image',
+    src: "media/conduction_series/playtime_front.jpg",
+    imgClass: 'object-cover object-[25%_75%] w-full h-full aspect-square',
+    alt: 'photo of the front of the PLAYTIME album showing a drawing of a black vinyl disk on a white background',
+    width: 3990,
+    height: 5057,
+    blurDataURL: "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAgCdASoKAA0AAUAmJYwCdDBFKwAbDmEZs45WoAFhAAD+wodNy53sTG24M08/nP0QKSIHYXnFzA2dfzy6BTfuhN52p8T/2n0IKJgZheeFD7tOVb19Xrg23hh/TZdRS+Qv5j9NnThfMLKH8lXPWoSBjy5IMVh1sfgRysbDwPzwxgQXR4M+YJbawAA=",
+    caption: () => (<div>Our first album, PLAYTIME, is out now on <Link href="https://www.gruenrekorder.de/?page_id=22567" external>Gruenrekorder</Link>".</div>)
+  },
+
+  {
+    kind: 'image',
+    src: "media/conduction_series/playtime_back_with_sleeve.jpg",
+    imgClass: 'object-cover object-[25%_75%] w-full h-full aspect-square',
+    alt: 'photo of the back of the PLAYTIME album showing a graphic of a clock without hands',
+    width: 3710,
+    height: 4798,
+    blurDataURL: "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQAgCdASoKAA0AAUAmJZwCdADdLC/rj5igAP4Kj8y946z3kIgMGy9l/Fhtb9J3sd7/9v+SV1OyPlm0W2FDa1vgFr0HjasuzHPXb0N94lcfp+9WkbJ6gHc5y66XSfPcdqF7MWM24/QOx02btzzaCJ7AQ4mewAAA"
+  },
+
+  {
+    kind: 'image',
     src: "media/conduction_series/ConductionGroup2025.jpg",
     alt: 'conduction series members as of 2024',
     imgClass: 'object-contain w-full h-full bg-black',
