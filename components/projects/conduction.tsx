@@ -63,7 +63,7 @@ const media: MediaProps[] = [
     width: 3990,
     height: 5057,
     blurDataURL: "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAgCdASoKAA0AAUAmJYwCdDBFKwAbDmEZs45WoAFhAAD+wodNy53sTG24M08/nP0QKSIHYXnFzA2dfzy6BTfuhN52p8T/2n0IKJgZheeFD7tOVb19Xrg23hh/TZdRS+Qv5j9NnThfMLKH8lXPWoSBjy5IMVh1sfgRysbDwPzwxgQXR4M+YJbawAA=",
-    caption: () => (<div>Our first album, PLAYTIME, is out now on <Link href="https://www.gruenrekorder.de/?page_id=22567" external>Gruenrekorder</Link>".</div>)
+    caption: () => (<div>Our first album, PLAYTIME, is out now on <Link href="https://www.gruenrekorder.de/?page_id=22567" external>Gruenrekorder</Link>.</div>)
   },
 
   {
@@ -227,7 +227,7 @@ const text: Array<() => JSX.Element> = [
     <div><Link external href='http://conduction.wavefarm.org'>http://conduction.wavefarm.org</Link></div>
   </div>,
   () => <div>
-    <span class="font-stretch-expanded">The Conduction Series</span> <span class=""> is syndicated on <Link href="https://radiomonteaudio.org/" external>Radio MonteAudio</Link> in Montevideo, Uruguay, <Link href="https://tsonami.cl/" external >Radio Tsonami</Link> in Valpara&iacute;so, Chile,  <Link href="https://centrodeartesonoro.cultura.gob.ar/info/radio-caso/" external >Radio CASo</Link> in Buenos Aires, Argentina, <Link href="https://www.citr.ca/" external >CITR FM</Link> in Vancouver, Canada, <Link href="https://naisa.ca/naisa-radio/#conduction" external>New Adventures in Sound Art</Link> in Ontario, Canada, and on <Link href="https://1190.radio/" external >Radio 1190</Link> in Boulder/Denver, Colorado.</span>
+    <span class="font-stretch-expanded">The Conduction Series</span> <span class=""> is syndicated on https://gruenrekorder.de/ <Link href="https://radiomonteaudio.org/" external>Radio MonteAudio</Link> in Montevideo, Uruguay, <Link href="https://tsonami.cl/" external >Radio Tsonami</Link> in Valpara&iacute;so, Chile,  <Link href="https://centrodeartesonoro.cultura.gob.ar/info/radio-caso/" external >Radio CASo</Link> in Buenos Aires, Argentina, <Link href="https://www.citr.ca/" external >CITR FM</Link> in Vancouver, Canada, <Link href="https://naisa.ca/naisa-radio/#conduction" external>New Adventures in Sound Art</Link> in Ontario, Canada, and on <Link href="https://1190.radio/" external >Radio 1190</Link> in Boulder/Denver, Colorado.</span>
   </div>,
   () => <div>
     <span class="font-stretch-expanded">The Conduction Series</span> members are Betsey Biggs (US), August Black (US), Peter Courtemanche (CA), Florencia Curci (AR), Jeff Economy (USA), Anna Friz (CA/DK), Jimmy Garver (US), Maximilian Goldfarb (US), Virginia Mantinian(AR), and Rodrigo R&iacute;os Zunino (CL).
@@ -246,7 +246,8 @@ const extras = [
       },
       {
         label: "members",
-        item: () => <>August Black, Betsey Biggs, Peter Courtemanche, Florencia Curci, Jeff Economy, Anna Friz, Jimmy Garver, Maximilian Goldfarb, Virginia Mantinian, and Rodrigo R&iacute;os Zunino</>
+        item: () => <>August Black, Betsey Biggs, Peter Courtemanche, Florencia Curci, Jeff Economy, Anna Friz, Jimmy Garver, Maximilian Goldfarb, Virginia Mantinian, and Rodrigo R&iacute;os Zunino</>Y
+
       }
     ]
   },
